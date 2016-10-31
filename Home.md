@@ -10,3 +10,7 @@
 > * Reservation - for each customer it should be stored, what trips with which excursions he has reserved
 
 > Usage: Customer can browse trips catalogue, he can make reservations where he can also choose optional excursions on his trip. Administrator can use administrative interface for managing trips and excursions (CRUD) and also an ability to list all customers and reservations.
+
+
+**Use Case Diagram**
+![Use Case](https://i.imgsafe.org/79f4171bee.png)
