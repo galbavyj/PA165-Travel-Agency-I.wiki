@@ -20,7 +20,7 @@
 **Class Diagram**
 ![](https://i.imgsafe.org/79f7ec0fb9.jpg)
 
-How to test rest:
+## How to test rest:
 Create a new excursion
 curl -X POST -i -H "Content-Type: application/json" --data '{"id":null,"fromDate":"2017-01-01","durationInHours":3,"description":"Beautiful excursion with amazing views","place":"High Tatras","price":2000,"created":"2016-12-18","trip":null,"reservations":[],"excursionType":"ENTERTAINMENT"}' http://localhost:8080/pa165/rest/excursions/create
 
